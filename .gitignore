@@ -1,0 +1,4 @@
+*.so
+dist/*
+manual_out/*
+test/*
